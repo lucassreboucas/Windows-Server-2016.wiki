@@ -6,12 +6,32 @@ Clique e faça [Download](https://www.microsoft.com/pt-br/evalcenter/download-wi
 ## Pré-requisitos
 * Para instalar o Windows Server corretamente, seu computador deve atender aos requisitos mínimos de hardware.
 
-O desempenho do processador depende não apenas da frequência do relógio do processador, mas também do número de núcleos e do tamanho do cache do processador. Estes são os requisitos do processador.
+**CPU:**
+* **Mínimo:**
 
-Mínimo:
+> Processador de 1,4 GHz e 64 bits
 
-Processador de 1,4 GHz e 64 bits
-Compatível com conjunto de instruções de x64
-Oferece suporte a NX e DEP
-Oferece suporte a CMPXCHG16b, LAHF/SAHF e PrefetchW
-Oferece suporte à Conversão de endereços de segundo nível (EPT ou NPT)
+> Compatível com conjunto de instruções de x64
+
+> Oferece suporte a NX e DEP
+
+> Oferece suporte a CMPXCHG16b, LAHF/SAHF e PrefetchW
+
+> Oferece suporte à Conversão de endereços de segundo nível (EPT ou NPT)
+
+**RAM:**
+> 512 MB para Server Core
+
+> 2 GB para Server com Experiência Desktop
+
+> Tipo ECC (Error Correcting Code) ou tecnologia semelhante para implantações de host físicas
+
+**ARMAZENAMENTO:**
+> Mínimo: 32 GB de espaço
+
+**REDE:**
+* **Mínimo:**
+
+> Um adaptador Ethernet com capacidade de no mínimo 1 GB por segundo de taxa de transferência
+
+> Compatível com a especificação de arquitetura PCI Express
