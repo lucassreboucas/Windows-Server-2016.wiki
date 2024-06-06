@@ -1,5 +1,13 @@
 # Introdução
-Este repositório tem por objetivo documentar, de forma detalhada, as etapas de instalação do Windows Server 2016. Disciplina de Redes de Computadores II, ministrada pelo professor Paulo Henrique Sousa Barbosa no Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - IFMA - Campus Imperatriz. 
+**Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - IFMA - Campus Imperatriz**
+
+**Disciplina:** Redes de Computadores II
+
+**Professor:** Paulo Henrique Sousa Barbosa
+
+**Aluno:** Lucas Souza Rebouças
+
+Este repositório tem por objetivo documentar, de forma detalhada, as etapas de instalação e configuração do Windows Server 2016.
 ## Download da ISO
 Clique e faça [Download](https://www.microsoft.com/pt-br/evalcenter/download-windows-server-2016)
 * OBS: Selecione o idioma de sua preferência (neste exemplo usaremos "Inglês")
