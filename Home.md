@@ -3,7 +3,7 @@
 
 **Disciplina:** Redes de Computadores II
 
-**Professor:** Paulo Henrique Sousa Barbosa
+**Professor:** [Paulo Henrique Sousa Barbosa](https://github.com/agenteph)
 
 **Aluno:** Lucas Souza Rebouças
 
